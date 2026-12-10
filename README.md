@@ -1,13 +1,10 @@
 # Hi, I'm Tamás 👋
 
-Senior Frontend Engineer with 9+ years in web development and 8 years of Vue.js, from Vue 2 and Nuxt to Vue 3 with the Composition API and TypeScript, with React and Next.js along the way. Based in Pécs, Hungary, open to remote or hybrid work.
+Senior Frontend Engineer with 9+ years in web development and 8 years of Vue.js, from Vue 2 and Nuxt to Vue 3 with the Composition API and TypeScript, with React and Next.js along the way. Based in Pécs, Hungary.
 
 - 🧱 **Frontend architecture:** most recently the lead frontend developer at Greenspark, a climate-impact SaaS for e-commerce merchants. I rebuilt the dashboard on Vue 3, Pinia and strict TypeScript, introduced testing from zero and published the company's Vue component library.
-- 🤖 **AI product, full-stack:** co-built a merchant AI Assistant in Vue 3 and NestJS that answers questions and takes actions in the dashboard.
+- 🤖 **AI product, full-stack:** co-built a merchant AI Assistant in Vue 3 and Node.js (NestJS) that answers questions and takes actions in the dashboard.
 - ⚙️ **AI-native development:** I laid the foundation for the team's AI-assisted workflow, with agent rules and skills for Claude Code and Cursor, and a spec-to-pull-request delivery process later automated with sub-agents.
-- 🎯 **Product engineering:** I own a feature from the customer problem through spec, build and release to measuring whether it worked.
-
-Most of my recent work lives in private company repositories. The contribution graph shows that activity, without the code.
 
 ### Stack
 
