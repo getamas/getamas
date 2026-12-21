@@ -1,16 +1,12 @@
 # Hi, I'm Tamás 👋
 
-Senior Frontend Engineer with 9+ years in web development and 8 years of Vue.js, from Vue 2 and Nuxt to Vue 3 with the Composition API and TypeScript, with React and Next.js along the way. Based in Pécs, Hungary.
-
-- 🧱 **Frontend architecture:** most recently the lead frontend developer at Greenspark, a climate-impact SaaS for e-commerce merchants. I rebuilt the dashboard on Vue 3, Pinia and strict TypeScript, introduced testing from zero and published the company's Vue component library.
-- 🤖 **AI product, full-stack:** co-built a merchant AI Assistant in Vue 3 and Node.js (NestJS) that answers questions and takes actions in the dashboard.
-- ⚙️ **AI-native development:** I laid the foundation for the team's AI-assisted workflow, with agent rules and skills for Claude Code and Cursor, and a spec-to-pull-request delivery process later automated with sub-agents.
+Senior Frontend Engineer with 9+ years in web development. I work where the product problem and the technical design meet: I understand the need, write the spec, choose the approach and ship the feature. Frontend in React and Vue, TypeScript throughout, and across the stack when the feature needs it. Based in Pécs, Hungary, open to remote or hybrid work.
 
 ### Stack
 
-[![Stack](https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,react,nextjs,nodejs,nestjs,mongodb,vite,vitest,sass,githubactions)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=react,nextjs,ts,js,vue,nuxtjs,nodejs,nestjs,mongodb,vite,vitest,tailwind,githubactions)](https://skillicons.dev)
 
-**AI tools:** Claude Code · Cursor · GitHub Copilot · MCP servers
+**AI tools:** Claude Code · Cursor · MCP servers
 
 ### Find me
 
